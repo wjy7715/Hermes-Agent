@@ -87,7 +87,7 @@
 ### 1. 克隆仓库
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RuyiHermesAgent.git
+git clone https://github.com/wjy7715/Hermes-Agent.git
 cd RuyiHermesAgent
 ```
 
