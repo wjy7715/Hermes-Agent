@@ -1,0 +1,18 @@
+model:
+  provider: custom
+  default: Qwen/Qwen3-32B
+  base_url: https://api.siliconflow.cn/v1
+providers:
+  custom:
+    name: SiliconFlow
+    api: https://api.siliconflow.cn/v1
+    key_env: OPENAI_API_KEY
+    default_model: Qwen/Qwen3-32B
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
+onboarding:
+  seen:
+    openclaw_residue_cleanup: true
